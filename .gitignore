@@ -1,0 +1,10 @@
+# Файлы с переменными окружения
+.env
+.env.local
+.env.*.local
+
+# Возможно, ещё:
+__pycache__/
+*.pyc
+.vscode/
+.idea/
